@@ -1,7 +1,7 @@
 
 sources:
   - name: demo
-    database: raw  
+    database: Demo  
     schema: demo_schema  
     tables:
       - name: bike
